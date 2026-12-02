@@ -8,3 +8,5 @@
 - Genova Ponte Morandi sotto.jpg: Alessandro Vecchi, Public domain, https://commons.wikimedia.org/wiki/File:Genova_Ponte_Morandi_sotto.jpg
 - Genova - viadotto Polcevera - pila ovest.jpg: Giorgio Stagni, Public domain, https://commons.wikimedia.org/wiki/File:Genova_-_viadotto_Polcevera_-_pila_ovest.jpg
 - Genova - viadotto Polcevera - case.jpg: Giorgio Stagni, Public domain, https://commons.wikimedia.org/wiki/File:Genova_-_viadotto_Polcevera_-_case.jpg
+- Zerstörte Carolabrücke 11.09.2024 BT IMG 7776.jpg: Scalaran, CC0, https://commons.wikimedia.org/wiki/File:Zerst%C3%B6rte_Carolabr%C3%BCcke_11.09.2024_BT_IMG_7776.jpg
+- 20240911.Dresden.Eingestürzte Carolabrücke.-017.jpg: Bybbisch94, CC BY 4.0, https://commons.wikimedia.org/wiki/File:20240911.Dresden.Eingest%C3%BCrzte_Carolabr%C3%BCcke.-017.jpg
